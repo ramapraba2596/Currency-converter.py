@@ -1,0 +1,24 @@
+print("Currency Converter")
+print("1. INR to USD")
+print("2. USD to INR")
+print("3. INR to EUR")
+print("4. EUR to INR")
+
+choice = int(input("Enter your choice (1-4): "))
+amount = float(input("Enter amount: "))
+
+match choice:
+    case 1:
+        print("USD =", amount / 83)
+
+    case 2:
+        print("INR =", amount * 83)
+
+    case 3:
+        print("EUR =", amount / 90)
+
+    case 4:
+        print("INR =", amount * 90)
+
+    case _:
+        print("Invalid choice")
